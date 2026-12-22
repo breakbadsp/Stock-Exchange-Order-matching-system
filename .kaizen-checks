@@ -1,0 +1,5 @@
+# name	globs	command
+@all	.kaizen-checks
+@skip	*.md LICENSE .gitignore
+rust	src/* Cargo.toml Cargo.lock	cargo build --locked && cargo test --locked
+workflows	.github/*	uvx zizmor==1.33.1 --offline .github
